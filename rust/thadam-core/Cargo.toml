@@ -1,0 +1,29 @@
+[package]
+name = "thadam-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Core calculation, time, money (paise), encryption, and P2P sync logic for Thadam (WebAssembly + Tauri 2 Android/Windows)."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+wasm = ["dep:wasm-bindgen"]
+sqlite = ["dep:rusqlite"]
+
+[dependencies]
+aes-gcm = "0.10"
+base64 = "0.22"
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = "0.10"
+hmac = "0.12"
+pbkdf2 = { version = "0.12", features = ["simple"] }
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2.0"
+wasm-bindgen = { version = "0.2", optional = true }
+rusqlite = { version = "0.32", features = ["bundled"], optional = true }

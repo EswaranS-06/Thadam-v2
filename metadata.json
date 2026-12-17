@@ -1,0 +1,8 @@
+{
+  "name": "Thadam",
+  "description": "One fast, private offline-first app for daily tasks, time tracking, and INR household money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

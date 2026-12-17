@@ -1,0 +1,21 @@
+[package]
+name = "thadam-app"
+version = "0.1.0"
+description = "Thadam — Local-first Money, Tasks & Time Studio (Desktop & Mobile Tauri 2 Boilerplate)"
+authors = ["Thadam Contributors"]
+license = "MIT OR Apache-2.0"
+edition = "2021"
+
+[lib]
+name = "thadam_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thadam-core = { path = "../rust/thadam-core" }

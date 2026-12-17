@@ -1,0 +1,10 @@
+[package]
+name = "thadam-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Lightweight CLI companion for Thadam integer paise calculations and CSV SHA-256 verification."
+
+[dependencies]
+sha2 = "0.10"
+thadam-core = { path = "../thadam-core" }
